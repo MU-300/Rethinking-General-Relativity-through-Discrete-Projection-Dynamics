@@ -75,9 +75,9 @@ $$\theta_{k+1} = \theta_k + \delta_k$$
 
 ### 計量 $g_{\mu\nu}$ に依存するもの（本枠組みで置き換える対象）
 * **線素 $ds^2 = g_{\mu\nu} dx^\mu dx^\nu$** $\longrightarrow$ 射影グラム行列 **$G_{ij}$** に置換。
-* **アインシュタイン方程式 $G_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$** $\longrightarrow$ **不要**。$\mathcal{M}_n = P_1 U_n P_1$ のエルミート分解へ置換。
-* **アインシュタイン空間の式 $R_{\mu\nu} = \lambda g_{\mu\nu}$** $\longrightarrow$ 位相引き込みが一様で、**$G_{ij}$ の固有値分布が等方的**な状態に対応。
-* **測地線方程式** $\longrightarrow$ 巡回群 **$C_n$ における離散的な向きの引き継ぎ**に置換。
+* **アインシュタイン方程式 $G_{\mu\nu} = \frac{8\pi G}{c^4} T{\mu\nu}$** $\longrightarrow$ **不要**。 $\mathcal{M}_n = P_1 U_n P_1$ のエルミート分解へ置換。
+* **アインシュタイン空間の式 $R_{\mu\nu} = \lambda g_{\mu\nu}$** $\longrightarrow$ 位相引き込みが一様で、 **$G_{ij}$ の固有値分布が等方的**な状態に対応。
+* **測地線方程式** $\longrightarrow$ 巡回群  **$C_n$ における離散的な向きの引き継ぎ**に置換。
 
 ---
 
