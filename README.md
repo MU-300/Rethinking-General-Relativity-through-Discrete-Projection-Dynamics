@@ -149,6 +149,9 @@ $$\Delta f_{\text{total}} = \underbrace{\kappa \left( \frac{1}{r_e} - \frac{1}{r
 2. **軌道運動（速度項）**：横方向への移動がユニタリ更新 $U_n$ の一部を消費するため、観測窓 $P_1$ の内部クロックに回る成分が円軌道では $\approx \frac{1}{2}\beta^2 = \frac{\kappa}{2r_s}$ だけ目減りします。
 3. **工学的な意味**：衛星の原子時計の周波数を $10.23\text{ MHz}$ からわずかに下げて打ち上げる操作は、上空で余分に回ってしまう離散フレームの歩数を地上基準に同期させるための分周比調整に相当します。
 
+- ▶ **Weak-field simulation ($\kappa/b \ll 1$, 1x vs. 2x ratio):** [c_n_en.html](https://mu-300.github.io/リポジトリ名/assets/light_bending/c_n_en.html)
+- ▶ **Strong-field &amp; Phase Sink Profile (Vacuum → Black Hole, $\kappa \lessgtr 0$):** [c_n_phase_sink_en.html](https://mu-300.github.io/リポジトリ名/assets/light_bending/c_n_phase_sink_en.html)
+
 ---
 
 ## 5. GR読者から想定されるFAQ
