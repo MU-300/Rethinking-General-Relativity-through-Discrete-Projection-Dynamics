@@ -138,6 +138,9 @@ $$\Delta \theta = \sum_k \delta_k \longrightarrow \int_{-\infty}^{+\infty} \frac
 * **赤い矢印（ $\delta_k$）**
   太陽に近いコマほど引き込み角  $\delta_k$ が大きく、通り過ぎて遠ざかるにつれて $\delta_k \to 0$ となり、最後に付いた角度のまま直進します。
 
+- ▶ **Weak-field simulation ($\kappa/b \ll 1$, 1x vs. 2x ratio):** [c_n_en.html](https://mu-300.github.io/リポジトリ名/assets/light_bending/c_n_en.html)
+- ▶ **Strong-field &amp; Phase Sink Profile (Vacuum → Black Hole, $\kappa \lessgtr 0$):** [c_n_phase_sink_en.html](https://mu-300.github.io/リポジトリ名/assets/light_bending/c_n_phase_sink_en.html)
+
 ![離散フレーム引き継ぎアニメーション](light_bending_weak_field.gif)
 ## 5. GPS時計補正（約 +38.7 µs/日）の非計量計算
 
@@ -148,9 +151,6 @@ $$\Delta f_{\text{total}} = \underbrace{\kappa \left( \frac{1}{r_e} - \frac{1}{r
 1. **引き込みの差（重力項）**：地球という位相吸収源に近い地上では、1ステップごとの引き込みが大きく、上空の衛星に比べて観測窓 $P_1$ 上の有効フレームレートが相対的に低下します。
 2. **軌道運動（速度項）**：横方向への移動がユニタリ更新 $U_n$ の一部を消費するため、観測窓 $P_1$ の内部クロックに回る成分が円軌道では $\approx \frac{1}{2}\beta^2 = \frac{\kappa}{2r_s}$ だけ目減りします。
 3. **工学的な意味**：衛星の原子時計の周波数を $10.23\text{ MHz}$ からわずかに下げて打ち上げる操作は、上空で余分に回ってしまう離散フレームの歩数を地上基準に同期させるための分周比調整に相当します。
-
-- ▶ **Weak-field simulation ($\kappa/b \ll 1$, 1x vs. 2x ratio):** [c_n_en.html](https://mu-300.github.io/リポジトリ名/assets/light_bending/c_n_en.html)
-- ▶ **Strong-field &amp; Phase Sink Profile (Vacuum → Black Hole, $\kappa \lessgtr 0$):** [c_n_phase_sink_en.html](https://mu-300.github.io/リポジトリ名/assets/light_bending/c_n_phase_sink_en.html)
 
 ---
 
