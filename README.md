@@ -1,3 +1,31 @@
+* **Author / 著者:** Moriaki Mizuno (`MU-300`)
+* **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
+* [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
+* **Disclaimer / 免責事項（無保証）：**  
+> This work is provided **"AS IS"**, without warranty of any kind, express or implied, under CC0 1.0 Universal. The author assumes no liability for any damages or consequences arising from the use of this theoretical framework, documents, or simulation code.  
+> 本成果物（理論体系・文書・シミュレーションコード）は CC0 1.0 Universal に基づき **「現状有姿（AS IS）」かつ無保証** で提供されます。著者は、本内容の利用または参照によって生じたいかなる損害や結果についても一切の責任を負いません。
+## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
+> **Axiomatic Foundation / 公理的基盤:**  
+> This repository operates strictly within the metric-free framework of **Principal Ideal Cosmology**, anchored by the dual Zero Seat ($P_1 + P_2 + 0 = 1 + 0$, $P_1 P_2 = 0$) and discrete cyclic frame rates $C_n$. See [Scope & Axiomatic Boundaries (0. Axiom of the Zero Seat)](https://github.com/MU-300/MU-300/blob/main/README.md) for full definitions.  
+> 本リポジトリは、計量を排した「**Principal Ideal Cosmology**」の体系（ゼロ座の二重性 $P_1 + P_2 + 0 = 1 + 0, \; P_1 P_2 = 0$ および離散フレームレート $C_n$）に基づいています。定義の詳細は親ドキュメントの [Scope 0項（ゼロ座の公理）]([https://mu-300.github.io/Principal-Ideal-Cosmology/](https://github.com/MU-300/MU-300/blob/main/README.md)) を参照してください。
+### 1. Axiom of Dimensionlessness & Metric-Free Formulation (無次元性および計量排除の公理)
+All algebraic operations in this framework—specifically cyclic frame-rate rotation ( $`C_n`$) and orthogonal projection ( $` P_1 + P_2 = 1, \; P_1 P_2 = 0`$)—are strictly defined over **dimensionless, metric-free algebraic structures**. This architecture does not incorporate external physical units (e.g., SI units such as meters, seconds, kilograms, or joules), continuous spacetime metrics, or empirical dimensional constants.
+本体系におけるすべての代数的演算――すなわち基本フレームレート $`C_n `$ における離散回転および直交射影（$` P_1 + P_2 = 1, \; P_1 P_2 = 0`$ ）――は、 **物理単位や連続時空の計量を一切排除した純粋な無次元構造** の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
+
+### 2. Post-Hoc Nature of Physical Scales (物理的スケールの事後性)
+Dimensional quantities (length, time, mass, energy) are neither axioms nor derived outputs of this model. Rather, physical scales are *post-hoc* interpretive labels assigned only when an external observer introduces a reference yardstick. Consequently, quantitative fitting to dimensional experimental values is explicitly **out of scope**.
+長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の **適用範囲外（Out of Scope）** とする。
+
+### 3. Criteria for Structural & Topological Evaluation (構造的・トポロジカルな検証基準)
+The validity of this framework is evaluated solely by its discrete algebraic consistency and structural invariants across scales:
+本体系の正当性は、連続計量値の近似精度ではなく、スケールを超えて保存される以下の離散代数的整合性と構造的不変量のみによって評価される：
+* **Symmetry Condensation & Degeneracy:** Allowed branching counts, principal ideal ( $`P_1`$) condensation ratios, and root-system partitions.
+  （**対称性の凝縮と縮退：** 許容される分岐数、単項イデアル $`P_1`$ への回収比率、およびルート系の分割構造）
+* **Orthogonal Apoptosis & Phase Cancellation:** Elimination of redundant degrees of freedom into $`P_2 `$ and discrete interference/cancellation patterns under $` C_n`$ sampling.
+  （**直交アポトーシスと位相相殺：** 余剰自由度の $`P_2 `$ への排出条件、および $` C_n`$ サンプリング下における離散干渉・相殺パターン）
+* **Cross-Scale Isomorphism:** Self-similar structural correspondence across distinct physical and informational hierarchies without dimensional rescaling.
+  （**階層間同型性：** 次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
+
 ### 導入：なぜ「等価原理の見直し」と「離散」から始めるのか
 
 中学・高校の物理教育は、決定論的な美しさを教えてくれる反面、出発点に2つの大きなすり替えを含んでいます。
