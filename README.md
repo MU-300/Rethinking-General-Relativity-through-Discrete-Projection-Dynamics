@@ -119,7 +119,7 @@ $$\delta_k \approx -\frac{2\kappa b}{r_k^3} \, \Delta x_k$$
 
 ### 4.2 全体の偏向角 $\frac{2\kappa}{b}$ への収束
 
-最接近点 $x = 0$ を挟んで、ずっと手前（$-\infty$）からずっと先（ $+\infty$）まで毎フレームの向き直し $\delta_k$ をバトンタッチして合計すると、全体の偏向角 $\Delta\theta$ は次のように求まります。
+最接近点 $x = 0$ を挟んで、ずっと手前（ $-\infty$）からずっと先（ $+\infty$）まで毎フレームの向き直し $\delta_k$ をバトンタッチして合計すると、全体の偏向角 $\Delta\theta$ は次のように求まります。
 
 $$\Delta \theta = \sum_k \delta_k \longrightarrow \int_{-\infty}^{+\infty} \frac{2\kappa b}{(x^2 + b^2)^{3/2}} \, dx = \frac{2\kappa}{b} \left[ \frac{x}{\sqrt{x^2 + b^2}} \right]_{-\infty}^{+\infty} = \frac{4\kappa}{b}$$
 
