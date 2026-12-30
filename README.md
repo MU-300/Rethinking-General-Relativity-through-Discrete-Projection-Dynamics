@@ -80,7 +80,7 @@ Instead of presupposing differential geometry (Christoffel symbols and the Riema
 | **Integration / Accumulation** | Continuous integral $\int_0^t$ and accumulated history | **Not required** (only discrete per-frame handover $\theta_{k+1} = \theta_k + \delta_k$) |
 | **Cause (Sun / Stars)** | Mass-energy source $T_{\mu\nu}$ curving spacetime | Local difference in phase entrainment (absorption) via $\mathcal{M}_n = P_1 U_n P_1$ |
 | **Null Geodesic** | $ds^2 = 0$ trajectory on curved continuous spacetime | Direction handover in discrete $C_n$ frame updates (polygonal path) |
-| **Gravity & Electromagnetism** | Separate equations ($G_{\mu\nu}$ and $F_{\mu\nu}$) | Hermitian decomposition of a single operator $\mathcal{M}_n$ (symmetric $G_{ij}$ / antisymmetric $F_{ij}$) |
+| **Gravity & Electromagnetism** | Separate equations ($G_{\mu\nu}$ and $F_{\mu\nu}$) | Hermitian decomposition of a single operator $\mathcal{M}n$ (symmetric $G_{ij}$ / antisymmetric $F_{ij}$) |
 | **Observables** | Deflection $\frac{4GM}{c^2b}$ / perihelion shift / GPS shift | Open orbit $\frac{2\kappa}{b}$ / closed orbit $\frac{3\pi\kappa}{a(1-e^2)}$ / GPS $\kappa\left(\frac{1}{r_e} - \frac{3}{2r_s}\right)$ |
 
 ---
@@ -161,7 +161,7 @@ $$\delta_k \approx -\frac{\kappa b}{r_k^3} \, \Delta x_k$$
 
 ## 6. Non-Metric Calculation of the GPS Clock Shift (~ +38.7 µs/day)
 
-The GPS satellite clock correction combines the gravitational speedup (**~ +45.9 µs/day**) and the orbital-velocity slowdown (**~ −7.2 µs/day**). Without using the metric $g_{00}$, it can be expressed purely via the dimensionless coupling ratio $\kappa$ (corresponding to $GM/c^2$) as the relative frame-rate difference between the ground ($r_e$) and satellite orbit ($r_s$):
+The GPS satellite clock correction combines the gravitational speedup (**~+45.9 µs/day**) and the orbital-velocity slowdown (**~−7.2 µs/day**). Without using the metric $g_{00}$, it can be expressed purely via the dimensionless coupling ratio $\kappa$ (corresponding to $GM/c^2$) as the relative frame-rate difference between the ground ($r_e$) and satellite orbit ($r_s$):
 
 $$\Delta f_{\text{total}} = \underbrace{\kappa \left( \frac{1}{r_e} - \frac{1}{r_s} \right)}_{\text{Frame-rate speedup from differential entrainment: ~}+45.9\text{ }\mu\text{s/day}} - \underbrace{\frac{1}{2}\frac{\kappa}{r_s}}_{\text{Phase allocation loss from motion: ~}-7.2\text{ }\mu\text{s/day}} = \kappa \left( \frac{1}{r_e} - \frac{3}{2r_s} \right) \approx +38.7\text{ }\mu\text{s/day}$$
 
