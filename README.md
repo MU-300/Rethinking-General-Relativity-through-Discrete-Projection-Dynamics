@@ -1,3 +1,4 @@
+**[日本語版 (Japanese) README_jp.md](./README_jp.md)**
 # Rethinking General Relativity through Discrete Projection Dynamics
 
 * **Author:** Moriaki Mizuno (`MU-300`)
