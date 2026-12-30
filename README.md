@@ -26,7 +26,7 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 
 ---
 
-## Introduction: Why Start with "Rethinking the Equivalence Principle" and "Discreteness"?
+## Introduction: Why Start with "Rethinking the Equivalence Principle," "Discreteness," and "No Origin"?
 
 High school and introductory physics education teaches a deterministic elegance, yet it contains two major sleights of hand right at the starting line:
 
@@ -34,6 +34,8 @@ High school and introductory physics education teaches a deterministic elegance,
    In falling-body experiments, heavy and light objects fall identically (the equivalence principle). Although we start by ignoring mass with $y = vt$ or $y = \frac{1}{2}gt^2$, we later write the equation of motion $m\ddot{y} = -mg$—**deliberately introducing mass $m$ on both sides only to cancel it out**—and return to the story that "masses pull on each other."
 2. **The illusion that "integration (continuity)" is fundamental, even though every observation is discrete ($t_1, t_2, \dots$)**
    From Galileo's inclined plane to modern instrumentation, what we actually obtain is always a **discrete sequence of frames ($t_1, t_2, \dots$)**. Nevertheless, physics education presents the smooth continuous limit (the integral $\int$)—a computational convenience—as if it were nature itself.
+3. **Leaving the coordinate origin undecided before measuring the "distance from past $t_1$ to present $t_2$"**
+   Whether you place the origin at the Earth, the Sun, or the galactic center yields completely different values for the same $t_1 \to t_2$ displacement. Continuous physics implicitly assumes an absolute, immovable origin, yet choosing an origin is merely assigning a label to the observation window $P_1$.
 
 From the perspective of discrete $C_n$ frames, we can cleanly let go of the ingrained habit of thinking in terms of **"accumulation from $t = 0$."**
 
