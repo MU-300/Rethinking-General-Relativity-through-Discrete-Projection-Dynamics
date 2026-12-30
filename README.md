@@ -26,7 +26,9 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 * **Cross-Scale Isomorphism:** Self-similar structural correspondence across distinct physical and informational hierarchies without dimensional rescaling.
   （**階層間同型性：** 次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
 
-### 導入：なぜ「等価原理の見直し」と「離散」から始めるのか
+---
+
+## 導入：なぜ「等価原理の見直し」と「離散」から始めるのか
 
 中学・高校の物理教育は、決定論的な美しさを教えてくれる反面、出発点に2つの大きなすり替えを含んでいます。
 
@@ -43,8 +45,6 @@ The validity of this framework is evaluated solely by its discrete algebraic con
   $t = 0$ という絶対的な原点も、過去の履歴を溜め込むタンクもいりません。**あるのは常に「今このコマ（ $\theta_k$）」と「次の1コマへの差分（ $\delta_k$）」だけです。**
 
 本枠組みは、この出発点に立ち返って、質量 $m$ の導入や連続的な積分 $\int$ を前提とせず、**すべての物体と光が同じ観測窓 $P_1$ と遷移作用素 $\mathcal{M}_n = P_1 U_n P_1$ に従って次のコマへ引き継がれる** というシンプルな構造から現象を見直します。
-
----
 
 ## 1. 本体系の骨格（3つのコア知識と基本定義）
 
@@ -68,8 +68,6 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 > **なぜ「時間」ではなく「フレームレート」と呼ぶのか**  
 > 連続的な時間 $t$ を先に仮定すると、「その $t$ の長さを測るための計量 $g_{00}$」が必ず必要になります。パラパラ漫画のコマ送りのように「1ステップの回転 $U_n$ と射影 $P_1$ の切り替え」を基本単位にすれば、**計量を使わずに「進み方の相対的な違い（＝GPS補正や光の偏向）」をそのまま記述できます。**
 
----
-
 ## 2. GRとの基本対応表
 
 | 階層 | 一般相対性理論（GR） | 本枠組み（非計量・離散射影） |
@@ -83,8 +81,6 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 | **ヌル測地線** | 歪んだ連続時空上の $ds^2 = 0$ の軌道 | 巡回群 $C_n$ の離散フレーム更新における向きの引き継ぎ（折れ線軌跡） |
 | **重力と電磁力** | 別々の方程式（ $G_{\mu\nu}$ と $F_{\mu\nu}$） | 単一作用素 $\mathcal{M}n$ のエルミート分解（対称成分 $G_{ij}$ / 反対称成分 $F_{ij}$） |
 | **観測結果** | 偏向角 $\frac{4GM}{c^2b}$ / 近日点移動 / GPS補正 | 開軌道 $\frac{2\kappa}{b}$ / 閉軌道 $\frac{3\pi\kappa}{a(1-e^2)}$ / GPS $\kappa\left(\frac{1}{r_e} - \frac{3}{2r_s}\right)$ |
-
----
 
 ## 3. 3つのコア概念の転換
 
@@ -104,8 +100,6 @@ $$\theta_{k+1} = \theta_k + \delta_k$$
 * **対称（エルミート）成分** $\frac{1}{2}(\mathcal{M}n + \mathcal{M}n^\dagger) \longrightarrow$ **重力に対応する構造（ $G_{ij}$）**（見かけのスケールや距離感の偏り）
 * **反対称（反エルミート）成分** $\frac{1}{2}(\mathcal{M}n - \mathcal{M}n^\dagger) \longrightarrow$ **電磁気に対応する構造（ $F_{ij}$）**（位相の回転・ひねり・循環）
 
----
-
 ## 4. GRの方程式の仕分け：計量と無関係な骨格 vs. 置き換える対象
 
 本枠組みはGRの数学的構造をすべて捨てるわけではなく、**計量 $g_{\mu\nu}$ に依存しない位相的・代数的骨格**と、**計量に依存する連続表現**を明確に切り分けます。
@@ -120,8 +114,6 @@ $$\theta_{k+1} = \theta_k + \delta_k$$
 * **アインシュタイン方程式 $G_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$** $\longrightarrow$ **不要**。 $\mathcal{M}_n = P_1 U_n P_1$ のエルミート分解へ置換。
 * **アインシュタイン空間の式 $R_{\mu\nu} = \lambda g_{\mu\nu}$** $\longrightarrow$ 位相引き込みが一様で、**$G_{ij}$ の固有値分布が等方的**な状態に対応。
 * **測地線方程式** $\longrightarrow$ 巡回群  **$C_n$ における離散的な向きの引き継ぎ** に置換。
-
----
 
 ## 5. 光の曲がり：離散フレーム引き継ぎの方程式とシミュレーション
 
@@ -158,8 +150,6 @@ $$\delta_k \approx -\frac{\kappa b}{r_k^3} \, \Delta x_k$$
 
 ![離散フレーム引き継ぎアニメーション](light_bending_weak_field.gif)
 
----
-
 ## 6. GPS時計補正（約 +38.7 µs/日）の非計量計算
 
 GPS衛星の時計補正は、重力による進み（**約 +45.9 µs/日**）と軌道速度による遅れ（**約 −7.2 µs/日**）の合算です。計量 $g_{00}$ を使わずに、無次元結合比 $\kappa$（ $\equiv GM/c^2$ に相当）だけで、地上（ $r_e$）と衛星軌道（ $r_s$）の相対的なフレームレート差として表せます。
@@ -169,8 +159,6 @@ $$\Delta f_{\text{total}} = \underbrace{\kappa \left( \frac{1}{r_e} - \frac{1}{r
 1. **引き込みの差（重力項）**：地球という位相吸収源に近い地上では、1ステップごとの引き込みが大きく、上空の衛星に比べて観測窓 $P_1$ 上の有効フレームレートが相対的に低下します。
 2. **軌道運動（速度項）**：横方向への移動がユニタリ更新 $U_n$ の一部を消費するため、観測窓 $P_1$ の内部クロックに回る成分が円軌道では $\approx \frac{1}{2}\beta^2 = \frac{\kappa}{2r_s}$ だけ目減りします。
 3. **工学的な意味**：衛星の原子時計の周波数を $10.23\text{ MHz}$ からわずかに下げて打ち上げる操作は、上空で余分に回ってしまう離散フレームの歩数を地上基準に同期させるための分周比調整に相当します。
-
----
 
 ## 7. GR読者から想定されるFAQ
 
