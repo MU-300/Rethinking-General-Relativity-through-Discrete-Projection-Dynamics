@@ -135,9 +135,9 @@ $$\delta_k \approx -\frac{\kappa b}{r_k^3} \, \Delta x_k$$
 
 ### 5.2 インタラクティブ・シミュレーション（ブラウザ実行）
 
-* ▶ **Weak-field simulation ($\kappa/b \ll 1$, 1x vs. 2x ratio):** [cn_en.html](https://mu-300.github.io/リポジトリ名/assets/cn_weak.html)
+* ▶ **Weak-field simulation ($\kappa/b \ll 1$, 1x vs. 2x ratio):** [cn_en.html](https://mu-300.github.io/Rethinking-General-Relativity-through-Discrete-Projection-Dynamics/assets/cn_weak.html)
   直進近似の弱場モデル。離散フレーム数 $C_n$ を下げて `+1 Step` を押すことで、折れ線が滑らかな曲線へ近づく様子と $1:2$ の比率を確認できます。
-* ▶ **Strong-field & Phase Sink Profile (Vacuum → Black Hole, $\kappa \lessgtr 0$):** [cn_phase_sink_en.html](https://mu-300.github.io/リポジトリ名/assets/cn_strong_field_en.html)
+* ▶ **Strong-field & Phase Sink Profile (Vacuum → Black Hole, $\kappa \lessgtr 0$):** [cn_phase_sink_en.html](https://mu-300.github.io/Rethinking-General-Relativity-through-Discrete-Projection-Dynamics/assets/cn_strong_field_en.html)
   直進近似を外した一般方向モデル。Vacuum（ $\kappa = 0$）→ Sun（ $C_{720}$）→ Massive Star（ $C_{2160}$）→ Black Hole（ 光子球 $r = 3\kappa$・ $P_1 \to P_2$ 取り込み）と、符号反転 Source（ $\kappa < 0$）までを1画面で比較できます。
 
 ### 5.3 弱場条件での比較図・アニメーション
