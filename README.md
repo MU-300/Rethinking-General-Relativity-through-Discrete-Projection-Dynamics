@@ -41,7 +41,7 @@ From the perspective of discrete $C_n$ frames, we can cleanly let go of the ingr
 * **Discrete frame handover ($\theta_{k+1} = \theta_k + \delta_k$):**
   There is no need for an absolute origin $t = 0$ or a tank storing past history. **All that exists is the current frame ($\theta_k$) and the differential step to the next frame ($\delta_k$).**
 
-Returning to this starting point, this framework does not assume the introduction of mass $m$ or continuous integration $\int$. Instead, it re-examines phenomena from a simple structure in which **all matter and light are handed over to the next frame according to the same observation window $P_1$ and transition operator $\mathcal{M}_n = P_1 U_n P_1$.**
+Returning to this starting point, this framework does not assume the introduction of mass $m$ or continuous integration $\int$. Instead, it re-examines phenomena from a simple structure in which **all matter and light are handed over to the next frame according to the same observation window $P_1$ and transition operator $\mathcal{M}n = P_1 U_n P_1$.**
 
 ---
 
@@ -51,7 +51,7 @@ Instead of presupposing differential geometry (Christoffel symbols and the Riema
 
 ### 1.1 Quaternions & Unitary Rotation ($SU(2)$ / $\mathcal{M}_n$)
 * **Role:** The core language for describing spatial rotations and state updates not as coordinate distortions, but as phase rotations.
-* **Transition Operator $\mathcal{M}_n = P_1 U_n P_1$:** Applies a one-step unitary rotation $U_n$ to the overall state and sandwiches it with the observation window $P_1$. Read right to left, it represents one cycle: *start in $P_1$ → rotate one frame via $U_n$ → project back onto $P_1$ to read out.*
+* **Transition Operator $\mathcal{M}n = P_1 U_n P_1$:** Applies a one-step unitary rotation $U_n$ to the overall state and sandwiches it with the observation window $P_1$. Read right to left, it represents one cycle: start in $P_1$ → rotate one frame via $U_n$ → project back onto $P_1$ to read out.
 * **Reference State (Vacuum):** The completely symmetric baseline where there is no differential entrainment, orthogonal projection holds as $P_1 + P_2 = 1$, and the projected Gram matrix remains the identity ($G_{ij} = I$, $F_{ij} = 0$).
 
 ### 1.2 Symmetry & Group Theory (Cyclic Group $C_n$, Coxeter Groups, Principal Ideals)
@@ -100,8 +100,8 @@ At each step when $\mathcal{M}_n = P_1 U_n P_1$ acts, the difference in phase en
 ### 3.3 Deriving Gravity and Electromagnetism (Hermitian Decomposition of a Single Operator)
 Without adding extra spacetime dimensions or solving the Einstein and Maxwell equations separately, simply applying **Hermitian decomposition** to $\mathcal{M}_n = P_1 U_n P_1$ separates both structures simultaneously:
 
-* **Symmetric (Hermitian) part:** $\frac{1}{2}(\mathcal{M}_n + \mathcal{M}_n^\dagger) \longrightarrow$ **Gravity-like structure ($G_{ij}$)** (apparent scale and distance bias)
-* **Antisymmetric (anti-Hermitian) part:** $\frac{1}{2}(\mathcal{M}_n - \mathcal{M}_n^\dagger) \longrightarrow$ **Electromagnetism-like structure ($F_{ij}$)** (phase rotation, twist, and circulation)
+* **Symmetric (Hermitian) part:** $\frac{1}{2}(\mathcal{M}n + \mathcal{M}n^\dagger) \longrightarrow$ **Gravity-like structure ($G_{ij}$)** (apparent scale and distance bias)
+* **Antisymmetric (anti-Hermitian) part:** $\frac{1}{2}(\mathcal{M}n - \mathcal{M}n^\dagger) \longrightarrow$ **Electromagnetism-like structure ($F_{ij}$)** (phase rotation, twist, and circulation)
 
 ---
 
@@ -138,7 +138,7 @@ $$\delta_k \approx -\frac{\kappa b}{r_k^3} \, \Delta x_k$$
 
 (A one-sided response alone carries a factor of $\frac{1}{2}$, whereas the symmetric response doubles it, yielding total deflection angles of $-\frac{\kappa}{b}$ and $-\frac{2\kappa}{b}$, respectively.)
 
-> *For the step-by-step derivation of $\delta_k$, see [Appendix A (Derivation of the Phase Entrainment Angle)](./Appendix.md).*
+> For the step-by-step derivation of $\delta_k$, see [Appendix A (Derivation of the Phase Entrainment Angle)](./Appendix.md).*
 
 ### 5.2 Interactive Simulations (Run in Browser)
 
